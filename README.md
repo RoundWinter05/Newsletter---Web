@@ -19,8 +19,8 @@ Desarrolla una página web usando HTML y CSS que permita a los usuarios suscribi
 ---
 
 ## 🔗 Enlace al proyecto
-Repositorio en GitHub: [Pega aquí tu enlace]  
-Deploy: [Pega aquí el deploy de GitHub Pages]
+Repositorio en GitHub: [https://github.com/RoundWinter05/Newsletter---Web.git]  
+Deploy: [https://roundwinter05.github.io/Newsletter---Web/]
 ---
 
 ## 📝 Reflexión
